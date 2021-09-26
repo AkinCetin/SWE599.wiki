@@ -1,3 +1,3 @@
-# ** Welcome to the SWE599 wiki!**
+#  Welcome to the SWE599 wiki page!
 
 
